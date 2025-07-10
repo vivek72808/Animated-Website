@@ -67,8 +67,6 @@ circleChaptaKaro();
 circleMouseFollower();
 firstPageAnim();
 
-//teeno element ko select karo, uske baad teeno par ek mousemove lagao, jab mousemove ho to ye pata karo ki mouse kaha par hai, jiska matlab hai mouse ki x and y position pata karo, ab mouse ki x y position ke badle ush image ko show karo and ush image ko move karo, move karte waqt rotate karo, and jaise jaise mouse tej chale waise waise rotation bhi tej ho jaye
-
 document.querySelectorAll(".elem")
 .forEach(function (elem) {
     var rotate = 0;
