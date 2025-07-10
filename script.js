@@ -29,7 +29,6 @@ function firstPageAnim(){
         ease: Expo.easeInOut
     })
 }
-//jab mouse move ho to hum log skew kar paaye aur maximumor skew and minimum skew define kar paaye, jab mouse move ho to chapta ki value badhe, aur jab mouse chalna band ho jaaye to chpta hata lo.
 
 function circleChaptaKaro() {
     // define default scale value
